@@ -19,7 +19,7 @@
 
 ### 03.Identify the MAC address of the Wi-Fi card
 `networksetup -getmacaddress Wi-Fi | awk '{print $3}'`
-> `networksetup` is a tool for viewing or changing network settings from the command line. We use the `-getmacaddress` to get the MAC-address (:D) flag and previously learned `awk` tool.
+> `networksetup` is a tool for viewing or changing network settings from the command line. We use the `-getmacaddress` to get the MAC-address and previously learned `awk` tool.
 
 ### 04. Identifiy the default gateway in the routing table
 `netstat -rn | grep 'en0' | grep 'default' | awk '{print $2}'`
